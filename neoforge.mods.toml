@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All rights reserved"
+
+[[mods]]
+modId="forgottenworld"
+version="0.1.0"
+displayName="The Forgotten World"
+description='''
+Mroczny, fabularny mod: opuszczone laboratoria, skażony świat i tajemnicza energia z innego wymiaru.
+'''
+
+[[dependencies.forgottenworld]]
+modId="neoforge"
+type="required"
+versionRange="[21.4,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.forgottenworld]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.4,1.22)"
+ordering="NONE"
+side="BOTH"
